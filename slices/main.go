@@ -23,9 +23,6 @@ import(
 	fmt.Println(slices.Equal(x,z)) // prints false
 	//fmt.Println(slices.Equal(x,s)) // doesn't compile
 
-
-	
-
 	// len
 	//fmt.Println("Length of y :",len(y))
 

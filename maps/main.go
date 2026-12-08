@@ -23,6 +23,5 @@ func main() {
 	totalWins["zebra"] = 2
 	fmt.Println(totalWins["camel"])
 	fmt.Println(totalWins["zebra"])
-
 	
 }
