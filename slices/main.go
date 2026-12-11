@@ -12,7 +12,7 @@ import(
 
 	fmt.Println(t,u)
 
-	// slice comparisions  == we use slices.Equal func
+	// slice comparisions not ==, we use slices.Equal func
 
 	x := []int {1,2,3,4,5}
 	y := []int {1,2,3,4,5}
@@ -40,10 +40,10 @@ import(
 
 	// make keyword
 
-	var a = make([]int ,5 ,10) // we can initlize the leand cap with make
-	a = append([]int {12,14,16,18,20},a...)
+	var a = make([]int ,5 ,10) // we can initlize the len and cap with make
+	a = append([]int {12,14,16,18,20},a...) // a... unpacks or spreads the slice
 
-	fmt.Println(a)
+	fmt.Println(a)	// [12 14 16 18 20 0 0 0 0 0]
 
 	// clear slice
 
@@ -62,7 +62,7 @@ import(
 	fmt.Println(e,len(e),cap(e))
 
 	// sub slice
-	// doen't make a copy instead the two variables are sharing the memory
+	// doen't make a copy, instead the two variables are sharing the memory
 	f := []string {"a", "b", "c", "d"}	// main sllice
 
 	//sub slices

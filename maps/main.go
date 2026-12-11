@@ -14,14 +14,15 @@ func main() {
 	}
 	fmt.Println(teams)
 	// make keyword with size, but like slices it can grow past by adding key values
-	// ages := make([string][]string ,10)  length 0 ,size 10
+	m := make(map[string]string,2)		//length 0 ,size 2  
 
+	// writing a elememt
+	m["name"] = "vamshi"
+	
+
+	fmt.Println(m)
 	// Reading and writing maps
 	
-	totalWins := map[string]int{}
-	totalWins["camel"] = 1
-	totalWins["zebra"] = 2
-	fmt.Println(totalWins["camel"])
-	fmt.Println(totalWins["zebra"])
+	
 	
 }
