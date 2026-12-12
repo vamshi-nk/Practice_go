@@ -34,7 +34,27 @@ func main(){
 
 	//iteration over maps
 
+	m:= map[string]string{
+		"first_name" : "Vamshi",
+		"last_name" : "Nukathoti",
+	}
+	
+	for key, value := range m{
+		fmt.Println(key , value)
+	}
 
+	// for only key or value
+	// replace k with for value 
+	for k := range m{
+		fmt.Println(k)
+	}
+
+	// iteration over strings , we have to import strings
+
+	for i,c := range "vamshi"{
+		// fmt.Println(i,)		// prints unicode so we have to use string
+		fmt.Println(i,string(c))
+	}
 }
 
 /*
