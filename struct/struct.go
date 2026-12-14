@@ -81,3 +81,18 @@ func main() {
 	// Access the embedded struct itself
 	fmt.Printf("\nFull details: %+v\n", c)
 }
+
+/*
+
+output :
+
+{Name:Vamshi Age:22 Class:cs}
+Name : Vamshi
+Age : 22
+Class : Computer Science
+Section: A
+Roll Number: 21
+
+Full details: {student:{Name:Vamshi Age:22 Class:Computer Science} Section:A Roll_no:21}
+
+*/
