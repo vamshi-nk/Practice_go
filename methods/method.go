@@ -13,7 +13,7 @@ type Employee struct {
 	salary int
 }
 
-// normal method
+// value reciever method
 // e Employee is variable and e is reciever variable
 // display is the method name we can give any name
 func (e Employee) display() {
@@ -22,7 +22,7 @@ func (e Employee) display() {
 	fmt.Println("Salary : ", e.salary)
 }
 
-// method with pointer , for salary increment
+// pointer reciever method
 // without pointer only copy of salary value changes
 // amount is beign used so we can change in main func
 func (e *Employee) salaryIncrement(amount int) {
@@ -38,10 +38,26 @@ func main() {
 	}
 	employee_1.display()
 
+	// pointer reciever method example
+
 	employee_2 := Employee{
 		name:   "Krishna",
 		age:    25,
 		salary: 70000,
 	}
+	// Pointer receiver method
+	// Normally, when passing a struct to a function that expects *Employee,
+	// we explicitly use &employee_2 to pass its memory address.
+	(&employee_2).salaryIncrement(5000)
+
+	// However, when calling a pointer receiver method on an addressable variable,
+	// Go automatically takes its address.
+	//
+	// Both calls are equivalent:
+	//
+	// (&employee_2).salaryIncrement(5000)
+	// employee_2.salaryIncrement(5000)
+	//
+	// Go automatically takes the address
 	employee_2.salaryIncrement(5000)
 }
