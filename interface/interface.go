@@ -4,7 +4,12 @@ import (
 	"fmt"
 )
 
+// An interface is a contract written by the caller describing the minimum behavior it needs;
+// any type that happens to have those methods satisfies it automatically,
+// which lets you swap implementations — for testing, for multiple backends, or to avoid coupling — without changing the caller.
+
 // 1. THE INTERFACE (The Job Description)
+// An interface is a contract. It says what something must be able to do, without saying how it does it.
 // "I don't care how you do it, but you must be able to Save and Get files."
 type FileStorage interface {
 	Save(filename string, data []byte) error
@@ -72,4 +77,8 @@ func main() {
 	// WE DON'T CHANGE A SINGLE LINE OF UploadUserProfilePicture!
 	cloudStore := &CloudStorage{BucketName: "my-client-bucket"}
 	UploadUserProfilePicture(cloudStore, "user123", pictureData)
+
+	// using simple_interface example
+	speak(Dog{})
+	speak(Cat{})
 }
