@@ -4,6 +4,9 @@ import (
 	"fmt"
 )
 
+// Golang have no traditional enums like c++ or java
+// golang uses constants to represent enums
+
 // orderStatus is a custom type based on string.
 // It represents the possible states of an order.
 type orderStatus string
